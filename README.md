@@ -9,4 +9,5 @@
 5. `head` - displays the head of a file (first 10 lines)
 6. `tail` - displays the tail of a file (last 10 lines)
 7. `cd` - change directory
-8. `ln` - create links between files 
+8. `ln` - create links between files
+9. `find` - looks for files and folders with a pattern 
