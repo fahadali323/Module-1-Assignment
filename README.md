@@ -15,5 +15,5 @@
 11. `mv` - move/rename files/directory
 12. `touch` - create files with current timestamps
 13. `chmod` - change file permissons
-13. `tar` - create or extract archive files.
-13.  `ps` - display running processes.
+14. `tar` - create or extract archive files.
+15. `top` - show system proceccess in real-time.
