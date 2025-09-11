@@ -11,3 +11,4 @@
 7. `cd` - change directory
 8. `ln` - create links between files
 9. `find` - looks for files and folders with a pattern 
+10. `rm` - remove files and directory
