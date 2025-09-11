@@ -7,3 +7,5 @@
 3. `pwd` - print working directory (prints where you are in directory)
 4. `cat` - displays content of a file to the terminal
 5. `head` - displays the head of a file (first 10 lines)
+5. `tail` - displays the tail of a file (last 10 lines)
+
